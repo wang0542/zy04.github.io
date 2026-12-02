@@ -1,0 +1,77 @@
+// P1 封面 — 喜鹊谋杀案风格：红底 + 黑剪影出血
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    background: '#0B0B0C',
+    padding: 0,
+    position: 'relative',
+    fontFamily: '"Noto Serif SC", "Source Han Serif SC", serif',
+}}>
+    {/* 右侧出血主视觉 */}
+    <Image
+        src="assets/cover_magpie.png"
+        style={{
+            position: 'absolute',
+            top: 0,
+            right: 0,
+            width: 780,
+            height: 720,
+            objectFit: 'cover',
+        }}
+    />
+    {/* 左侧内容区 */}
+    <Box style={{
+        position: 'absolute',
+        left: 60,
+        top: 0,
+        width: 620,
+        height: 720,
+        padding: '56px 0 0 0',
+        flexDirection: 'column',
+    }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <Box style={{ width: 44, height: 4, background: '#D8232A' }} />
+            <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 3, fontWeight: 'bold' }}>
+                CASE FILE 01
+            </Text>
+            <Text style={{ fontSize: 14, color: '#8A8681', letterSpacing: 2 }}>
+                校园数字生活调查
+            </Text>
+        </Box>
+
+        <Box style={{ flex: 1, justifyContent: 'center', paddingBottom: 40 }}>
+            <Text style={{ fontSize: 26, color: '#B8B4AC', lineHeight: 1.4, marginBottom: 18 }}>
+                —— 一桩关于 APP 堆砌的悬疑案件
+            </Text>
+            <Text style={{
+                fontSize: 68,
+                color: '#F5F3EF',
+                fontWeight: 'bold',
+                lineHeight: 1.16,
+                letterSpacing: 1,
+            }}>
+                “智慧校园”
+                <br />
+                成了大学生的
+                <br />
+                <span style={{ color: '#D8232A' }}>负担</span>？！
+            </Text>
+        </Box>
+
+        <Box style={{
+            flexDirection: 'row',
+            alignItems: 'flex-end',
+            justifyContent: 'space-between',
+            paddingBottom: 46,
+        }}>
+            <Text style={{ fontSize: 15, color: '#5E5B57', lineHeight: 1.6 }}>
+                以新闻传播视角的现场还原
+                <br />
+                数据来源：新京报评论 · 红辣椒评论 · 半月谈
+            </Text>
+            <Text style={{ fontSize: 15, color: '#D8232A', letterSpacing: 2 }}>
+                2026.11
+            </Text>
+        </Box>
+    </Box>
+</Slide>

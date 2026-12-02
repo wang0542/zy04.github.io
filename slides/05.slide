@@ -1,0 +1,111 @@
+// P5 罪证二 · 碎片化 — 对比式：现状 vs 应有
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    background: '#FFFFFF',
+    padding: '60px',
+    position: 'relative',
+    fontFamily: '"Noto Serif SC", "Source Han Serif SC", serif',
+}}>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between' }}>
+        <Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 12 }}>
+                <Box style={{ width: 46, height: 4, background: '#D8232A' }} />
+                <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 3, fontWeight: 'bold' }}>
+                    CASE 03 · 罪证二
+                </Text>
+            </Box>
+            <Text style={{ fontSize: 36, color: '#111111', fontWeight: 'bold', lineHeight: 1.2 }}>
+                一件小事，六个入口
+                </Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#8A8681', letterSpacing: 2, paddingTop: 4 }}>
+            P.05
+        </Text>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 40, marginTop: 34, minHeight: 0 }}>
+        {/* 左区：现状 */}
+        <Box style={{ flex: 1.15, flexDirection: 'column' }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 20 }}>
+                <Box style={{ width: 34, height: 34, background: '#111111', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 17, color: '#FFFFFF', fontWeight: 'bold' }}>现</Text>
+                </Box>
+                <Text style={{ fontSize: 24, color: '#111111', fontWeight: 'bold' }}>
+                    现状：每项服务一个入口
+                </Text>
+            </Box>
+
+            {/* 六个 App 芯片 */}
+            <Box style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
+                {['接水', '洗衣', '请假', '签到', '缴费', '查成绩'].map((t, idx) => (
+                    <Box key={idx} style={{
+                        width: 168,
+                        height: 84,
+                        background: '#F2F0EB',
+                        border: '1px solid #D8D5CE',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        flexDirection: 'column',
+                    }}>
+                        <Text style={{ fontSize: 19, color: '#111111', fontWeight: 'bold' }}>{t}</Text>
+                        <Text style={{ fontSize: 13, color: '#8A8681', marginTop: 5 }}>
+                            独立 App {idx + 1}
+                        </Text>
+                    </Box>
+                ))}
+            </Box>
+
+            <Text style={{ fontSize: 16, color: '#5E5B57', lineHeight: 1.65, marginTop: 22 }}>
+                各平台账号独立、操作逻辑互不兼容，手机桌面被密密麻麻的图标占满，内存被持续挤占，
+                学生时常出现忘记密码、找不到功能入口的尴尬处境。
+            </Text>
+        </Box>
+
+        {/* 中缝竖线 */}
+        <Box style={{ width: 1, background: '#D8D5CE' }} />
+
+        {/* 右区：应有 */}
+        <Box style={{ flex: 0.85, flexDirection: 'column', background: '#0B0B0C', padding: '28px 30px' }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 20 }}>
+                <Box style={{ width: 34, height: 34, background: '#D8232A', alignItems: 'center', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 17, color: '#FFFFFF', fontWeight: 'bold' }}>应</Text>
+                </Box>
+                <Text style={{ fontSize: 24, color: '#F5F3EF', fontWeight: 'bold' }}>
+                    应有：一个统一入口
+                </Text>
+            </Box>
+
+            <Box style={{
+                background: '#D8232A',
+                padding: '18px 20px',
+                alignItems: 'center',
+                justifyContent: 'center',
+                flexDirection: 'column',
+            }}>
+                <Text style={{ fontSize: 22, color: '#FFFFFF', fontWeight: 'bold' }}>
+                    校园服务统一平台
+                </Text>
+                <Text style={{ fontSize: 14, color: '#FFFFFF', marginTop: 8, opacity: 0.9 }}>
+                    接水 · 洗衣 · 请假 · 签到 · 缴费 · 查成绩
+                </Text>
+            </Box>
+
+            <Text style={{ fontSize: 16, color: '#B8B4AC', lineHeight: 1.65, marginTop: 22 }}>
+                数字化的价值，是把繁琐的流程藏在后台，减少人的重复劳动——而不是把繁琐流程摊开给学生。
+            </Text>
+
+            <Box style={{ marginTop: 'auto', paddingTop: 18, borderTop: '1px solid #2E2E2E' }}>
+                <Text style={{ fontSize: 15, color: '#8A8681', lineHeight: 1.6 }}>
+                    《新京报评论》：高校不妨发挥自身的专业和人才优势，鼓励相关专业的师生参与应用设计与开发，
+                    从学生最常使用的接水、洗衣、缴费等功能入手。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, height: 1, background: '#D8D5CE' }} />
+    <Text style={{ position: 'absolute', left: 60, top: 680, fontSize: 14, color: '#8A8681' }}>
+        来源：新京报评论 聂崇宇 2026.11.19 · 红辣椒评论 李嘉欣 2026.11.20
+    </Text>
+</Slide>

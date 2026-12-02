@@ -1,0 +1,87 @@
+// P7 真相 · 三重异化 — 黑场高潮页，三栏非均分（5:3:2）
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    background: '#0B0B0C',
+    padding: '60px',
+    position: 'relative',
+    fontFamily: '"Noto Serif SC", "Source Han Serif SC", serif',
+}}>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between' }}>
+        <Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 12 }}>
+                <Box style={{ width: 46, height: 4, background: '#D8232A' }} />
+                <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 3, fontWeight: 'bold' }}>
+                    CASE 05 · 真相
+                </Text>
+            </Box>
+            <Text style={{ fontSize: 36, color: '#F5F3EF', fontWeight: 'bold', lineHeight: 1.2 }}>
+                从传播学看：负担是怎么被生产出来的
+                </Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#5E5B57', letterSpacing: 2, paddingTop: 4 }}>
+            P.07
+        </Text>
+    </Box>
+
+    {/* 三栏非均分 */}
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 26, marginTop: 40, minHeight: 0 }}>
+        {/* 主栏 5 */}
+        <Box style={{ flex: 5, flexDirection: 'column' }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 14 }}>
+                <Text style={{ fontSize: 38, color: '#D8232A', fontWeight: 'bold' }}>异化一</Text>
+                <Text style={{ fontSize: 23, color: '#F5F3EF', fontWeight: 'bold' }}>议程设置</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#B8B4AC', lineHeight: 1.7, marginTop: 16 }}>
+                评价"智慧校园"成色的官方口径，是上线了多少款应用、后台沉淀了多少数据。
+                这套以建设方为主体的框架，把技术上线本身设定为成功，学生的真实使用体验则被过滤成
+                个别现象、偶发故障。于是"提质增效"成为唯一的公共叙事，"操作不便"始终进不了议程。
+            </Text>
+            <Box style={{ marginTop: 'auto', paddingTop: 18, borderTop: '1px solid #2E2E2E' }}>
+                <Text style={{ fontSize: 15, color: '#D8232A', lineHeight: 1.6 }}>
+                    数据显示的，不是数字化失败，而是评价标准的单一。
+                </Text>
+            </Box>
+        </Box>
+
+        {/* 副栏 3 */}
+        <Box style={{ flex: 3.4, flexDirection: 'column' }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 14 }}>
+                <Text style={{ fontSize: 38, color: '#D8232A', fontWeight: 'bold' }}>异化二</Text>
+                <Text style={{ fontSize: 23, color: '#F5F3EF', fontWeight: 'bold' }}>框架建构</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#B8B4AC', lineHeight: 1.7, marginTop: 16 }}>
+                同一批应用，两套话语。建设方讲"赋能师生、简化流程"，学生讲"折腾、臃肿、占内存"。
+                前者把技术当作目的，后者关心办事是否真的方便。当两套话语各自循环，
+                彼此听不见，问题就无法被定义为问题。
+            </Text>
+            <Box style={{ marginTop: 'auto', paddingTop: 18, borderTop: '1px solid #2E2E2E' }}>
+                <Text style={{ fontSize: 15, color: '#D8232A', lineHeight: 1.6 }}>
+                    微信话题阅读量接近 1 亿次，学生用转发完成了对官方话语的对冲。
+                </Text>
+            </Box>
+        </Box>
+
+        {/* 窄栏 2 */}
+        <Box style={{ flex: 2.6, flexDirection: 'column' }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 14 }}>
+                <Text style={{ fontSize: 38, color: '#D8232A', fontWeight: 'bold' }}>异化三</Text>
+                <Text style={{ fontSize: 23, color: '#F5F3EF', fontWeight: 'bold' }}>权责倒置</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#B8B4AC', lineHeight: 1.7, marginTop: 16 }}>
+                引入第三方运营，不等于把服务责任一并外包。学校与特定企业绑定合作，学生缺乏替代选择，
+                体验不佳也只能继续使用。责任在合同里模糊掉，成本却在手机上实实在在落地。
+            </Text>
+            <Box style={{ marginTop: 'auto', paddingTop: 18, borderTop: '1px solid #2E2E2E' }}>
+                <Text style={{ fontSize: 15, color: '#D8232A', lineHeight: 1.6 }}>
+                    学生，成为默认的成本承担者。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, height: 1, background: '#2E2E2E' }} />
+    <Text style={{ position: 'absolute', left: 60, top: 680, fontSize: 14, color: '#5E5B57' }}>
+        观点综合自：新京报评论 聂崇宇 2026.11.19 · 红辣椒评论 李嘉欣 2026.11.20 · 半月谈报道 2026.11.19
+    </Text>
+</Slide>

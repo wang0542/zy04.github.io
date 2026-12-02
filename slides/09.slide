@@ -1,0 +1,81 @@
+// P9 封底 — 黑色剪影出血 + 一句独白
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    background: '#0B0B0C',
+    padding: 0,
+    position: 'relative',
+    fontFamily: '"Noto Serif SC", "Source Han Serif SC", serif',
+}}>
+    <Image
+        src="assets/lone_student.png"
+        style={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+        }}
+    />
+    {/* 上方压暗，保证文字对比度 */}
+    <Box style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: '100%',
+        height: 300,
+        background: 'linear-gradient(180deg, rgba(11,11,12,0.92) 0%, rgba(11,11,12,0.72) 55%, rgba(11,11,12,0) 100%)',
+    }} />
+
+    <Box style={{
+        position: 'absolute',
+        left: 60,
+        right: 60,
+        top: 74,
+        flexDirection: 'column',
+    }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 34 }}>
+            <Box style={{ width: 44, height: 4, background: '#D8232A' }} />
+            <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 3, fontWeight: 'bold' }}>
+                判词
+            </Text>
+        </Box>
+
+        <Text style={{
+            fontSize: 34,
+            color: '#F5F3EF',
+            fontWeight: 'bold',
+            lineHeight: 1.5,
+            maxWidth: 1010,
+        }}>
+            少让学生下载一个 App，少看一次无关广告，
+            <br />
+            少走一道重复性的流程，
+            <br />
+            <span style={{ color: '#D8232A' }}>才是智慧校园真正该有的样子。</span>
+        </Text>
+    </Box>
+
+    {/* 底部信息层 */}
+    <Box style={{
+        position: 'absolute',
+        left: 60,
+        right: 60,
+        bottom: 44,
+        flexDirection: 'row',
+        alignItems: 'flex-end',
+        justifyContent: 'space-between',
+    }}>
+        <Box>
+            <Text style={{ fontSize: 14, color: '#8A8681', lineHeight: 1.8 }}>
+                参考资料：新京报评论《满屏校园 App 装不下"方便"二字》聂崇宇 · 2026.11.19
+                <br />
+                红辣椒评论《"智慧校园"不该沦为 APP 堆砌的秀场》李嘉欣 · 2026.11.20 · 半月谈报道
+            </Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 2 }}>
+            CASE CLOSED
+        </Text>
+    </Box>
+</Slide>

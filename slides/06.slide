@@ -1,0 +1,113 @@
+// P6 罪证三 · 广告入侵 — 流程链
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    background: '#FFFFFF',
+    padding: '60px',
+    position: 'relative',
+    fontFamily: '"Noto Serif SC", "Source Han Serif SC", serif',
+}}>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between' }}>
+        <Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 12 }}>
+                <Box style={{ width: 46, height: 4, background: '#D8232A' }} />
+                <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 3, fontWeight: 'bold' }}>
+                    CASE 04 · 罪证三
+                </Text>
+            </Box>
+            <Text style={{ fontSize: 36, color: '#111111', fontWeight: 'bold', lineHeight: 1.2 }}>
+                谁在买单，谁在赚钱
+                </Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#8A8681', letterSpacing: 2, paddingTop: 4 }}>
+            P.06
+        </Text>
+    </Box>
+
+    {/* 流程链 */}
+    <Box style={{ flexDirection: 'row', alignItems: 'stretch', marginTop: 38, gap: 0 }}>
+        {[
+            { no: '01', title: '平台接入', body: '各院系、各部门按照自身需求分头采购、独立开发应用，缺少顶层统筹' },
+            { no: '02', title: '入口碎片化', body: '平台零散杂乱、数据互不互通，碎碎的麻烦全都落到学生身上' },
+            { no: '03', title: '商业可乘之机', body: '入口越多，广告触达学生的机会就越多' },
+        ].map((s, idx) => (
+            <Box key={idx} style={{ flex: 1, flexDirection: 'row', alignItems: 'stretch' }}>
+                <Box style={{ flex: 1, flexDirection: 'column', padding: '22px 24px', background: idx === 2 ? '#0B0B0C' : '#F2F0EB' }}>
+                    <Text style={{ fontSize: 26, color: '#D8232A', fontWeight: 'bold' }}>
+                        {s.no}
+                    </Text>
+                    <Text style={{
+                        fontSize: 21,
+                        color: idx === 2 ? '#F5F3EF' : '#111111',
+                        fontWeight: 'bold',
+                        marginTop: 10,
+                    }}>
+                        {s.title}
+                    </Text>
+                    <Text style={{
+                        fontSize: 15,
+                        color: idx === 2 ? '#B8B4AC' : '#5E5B57',
+                        lineHeight: 1.6,
+                        marginTop: 12,
+                    }}>
+                        {s.body}
+                    </Text>
+                </Box>
+                {idx < 2 ? (
+                    <Box style={{ width: 40, alignItems: 'center', justifyContent: 'center' }}>
+                        <svg width={28} height={20} viewBox='0 0 28 20'>
+                            <path d='M0 10 H20 M13 3 L21 10 L13 17' fill='none' stroke='#D8232A' strokeWidth='3' />
+                        </svg>
+                    </Box>
+                ) : null}
+            </Box>
+        ))}
+    </Box>
+
+    {/* 证据行 */}
+    <Box style={{ flex: 1, flexDirection: 'column', marginTop: 32, minHeight: 0 }}>
+        <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 3, fontWeight: 'bold', marginBottom: 18 }}>
+            现场证据
+        </Text>
+        <Box style={{ flexDirection: 'row', gap: 16 }}>
+            {[
+                { t: '开机弹窗', d: '开机即弹出广告页面，稍不留神便又跳转到购物软件' },
+                { t: '页面侧边广告', d: '接个水还得先关广告，一件小事硬是被折腾出好几道程序' },
+                { t: '诱导按钮', d: '设置诱导按钮，引导学生跳转购物、营销等页面' },
+                { t: '卡顿闪退', d: '签到、缴费等基础功能时常卡顿闪退，稳定性难以保障' },
+            ].map((e, idx) => (
+                <Box key={idx} style={{
+                    flex: 1,
+                    flexDirection: 'column',
+                    paddingTop: 16,
+                    borderTop: '3px solid #111111',
+                }}>
+                    <Text style={{ fontSize: 18, color: '#111111', fontWeight: 'bold' }}>
+                        {e.t}
+                    </Text>
+                    <Text style={{ fontSize: 14, color: '#5E5B57', lineHeight: 1.6, marginTop: 10 }}>
+                        {e.d}
+                    </Text>
+                </Box>
+            ))}
+        </Box>
+
+        <Box style={{
+            background: '#D8232A',
+            padding: '14px 18px',
+            marginTop: 'auto',
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: 12,
+        }}>
+            <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold', flex: 1, lineHeight: 1.5 }}>
+                <span style={{ fontWeight: 'bold' }}>结论：</span>校园是立德树人的阵地，任何数字化工具的引入，都不应让校园沦为商业推广的流量渠道
+            </Text>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, height: 1, background: '#D8D5CE' }} />
+    <Text style={{ position: 'absolute', left: 60, top: 680, fontSize: 14, color: '#8A8681' }}>
+        来源：红辣椒评论《"智慧校园"不该沦为 APP 堆砌的秀场》李嘉欣 2026.11.20 · 新京报评论 2026.11.19
+    </Text>
+</Slide>

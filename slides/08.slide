@@ -1,0 +1,97 @@
+// P8 结案陈词 — 左标题色块 + 右三条破案方向
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    background: '#FFFFFF',
+    padding: '60px',
+    position: 'relative',
+    fontFamily: '"Noto Serif SC", "Source Han Serif SC", serif',
+}}>
+    <Box style={{ flexDirection: 'row', gap: 48, height: '100%', minHeight: 0 }}>
+        {/* 左栏黑块 */}
+        <Box style={{ width: 372, flexDirection: 'column', justifyContent: 'space-between' }}>
+            <Box>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 14 }}>
+                    <Box style={{ width: 46, height: 4, background: '#D8232A' }} />
+                    <Text style={{ fontSize: 14, color: '#D8232A', letterSpacing: 3, fontWeight: 'bold' }}>
+                        CASE 06 · 结案陈词
+                    </Text>
+                </Box>
+                <Text style={{ fontSize: 40, color: '#111111', fontWeight: 'bold', lineHeight: 1.25 }}>
+                    破案
+                    <br />
+                    方向
+                </Text>
+                <Box style={{ width: 52, height: 4, background: '#D8232A', marginTop: 22 }} />
+            </Box>
+            <Box style={{
+                background: '#0B0B0C',
+                padding: '24px 26px',
+            }}>
+                <Text style={{ fontSize: 18, color: '#F5F3EF', lineHeight: 1.65 }}>
+                    技术永远只是手段，
+                    <br />
+                    育人与服务才是最终目的。
+                </Text>
+            </Box>
+        </Box>
+
+        {/* 右栏三条方向 */}
+        <Box style={{ flex: 1, flexDirection: 'column', minHeight: 0 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 22 }}>
+                <Text style={{ fontSize: 14, color: '#8A8681', letterSpacing: 3, fontWeight: 'bold' }}>
+                    三条可行路径
+                </Text>
+                <Text style={{ fontSize: 14, color: '#8A8681', letterSpacing: 2 }}>
+                    P.08
+                </Text>
+            </Box>
+
+            {[
+                { no: '统筹', title: '打破部门壁垒', body: '学校做好统筹工作，同类服务尽量归集到同一个入口，不再零散上新应用；打通数据壁垒，让数据互通而非各自沉淀。' },
+                { no: '反馈', title: '建常态化反馈渠道', body: '引入平台的过程中搭建常态化反馈渠道，倾听学生真实感受，把师生实际使用体验纳入考量，而不是等学生被弹窗逼得卸载重装才来补救。' },
+                { no: '红线', title: '划定第三方准入边界', body: '对承接基础校园服务的第三方软件划定清晰的准入红线，在合同层面明确广告投放边界，把"服务教学、便利师生"写进准入条件。' },
+            ].map((d, idx) => (
+                <Box key={idx} style={{
+                    flexDirection: 'row',
+                    gap: 24,
+                    paddingTop: 20,
+                    paddingBottom: 20,
+                    borderBottom: idx === 2 ? 'none' : '1px solid #D8D5CE',
+                }}>
+                    <Box style={{ width: 92 }}>
+                        <Text style={{ fontSize: 24, color: '#D8232A', fontWeight: 'bold' }}>
+                            {d.no}
+                        </Text>
+                    </Box>
+                    <Box style={{ flex: 1 }}>
+                        <Text style={{ fontSize: 21, color: '#111111', fontWeight: 'bold' }}>
+                            {d.title}
+                        </Text>
+                        <Text style={{ fontSize: 15, color: '#5E5B57', lineHeight: 1.65, marginTop: 10 }}>
+                            {d.body}
+                        </Text>
+                    </Box>
+                </Box>
+            ))}
+
+            <Box style={{
+                background: '#D8232A',
+                padding: '15px 20px',
+                marginTop: 'auto',
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 12,
+            }}>
+                <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold', flex: 1, lineHeight: 1.5 }}>
+                    <span style={{ fontWeight: 'bold' }}>判词：</span>大家反感的从来不是数字化本身，而是粗劣、碎片化的数字化体验
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, right: 60, top: 670, height: 1, background: '#D8D5CE' }} />
+    <Text style={{ position: 'absolute', left: 60, top: 680, fontSize: 14, color: '#8A8681' }}>
+        来源：红辣椒评论 李嘉欣 2026.11.20 · 新京报评论 聂崇宇 2026.11.19
+    </Text>
+</Slide>
